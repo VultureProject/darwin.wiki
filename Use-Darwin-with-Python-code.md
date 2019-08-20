@@ -1,0 +1,3 @@
+To **connect to Darwin** from your **Python code**, you can use the **[Darwin Python Client](https://github.com/VultureProject/darwin-client-python)**. It allows you to talk to Darwin directly, either via Unix or TCP sockets.
+
+However, to use Darwin with TCP sockets, you need to configure a front-end server first. Please read the [Wiki page](https://github.com/VultureProject/darwin-client-python/wiki/HAProxy-configuration-example) to learn more about the DPC.
