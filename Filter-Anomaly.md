@@ -3,6 +3,7 @@
 ## Description
 It's a filter that apply algorithms on connection data, and find anomalies in this data.
 
+
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
