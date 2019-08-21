@@ -10,7 +10,10 @@ Welcome to the D.A.R.W.I.N. project documentation.
 - faup 1.5_1 or above
 - vulture-libtensorflow 0.4 or above
 
-python dependency for manager.py:
+#### fcontent_inspection
+- yara (libyara-dev) 3.1 or above
+
+#### python dependency
 - python-daemon
 
 ### Compilation
