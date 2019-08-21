@@ -4,6 +4,9 @@
 This filter's goal is to inspect data provided to it, and find patterns using the [Yara](https://github.com/VirusTotal/yara/tree/master/libyara) engine.
 As of today (29^th of July, 2019), this filter only works in pair with Rsyslog and its impcap and mmdarwin modules.
 
+## Dependencies 
+- yara (libyara-dev) 3.1 or above
+
 ## Parameters
 Content_inspection supports a set of parameters, listed in a Json formatted file and given to the filter through the general [Darwin configuration file](filters/Darwin_configuration).
 The different parameters are:
