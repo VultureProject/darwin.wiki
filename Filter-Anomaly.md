@@ -12,7 +12,7 @@ Example of darwin configuration for this filter :
         "exec_path": "/root/darwin/build/darwin_anomaly",
         "config_file":"",
         "output": "LOG",
-        "next_filter": ""
+        "next_filter": "",
         "nb_thread": 1,
         "log_level": "DEBUG",
         "cache_size": 0
