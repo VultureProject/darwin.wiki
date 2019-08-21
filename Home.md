@@ -17,7 +17,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 - python-daemon
 
 ### Compilation
-- gcc/g++ version 6.3.0 or above
+- gcc/g++ version 8.3.0 or above
 - cmake 3.7.2 or above
 - make
 
