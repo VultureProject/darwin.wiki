@@ -10,8 +10,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 - faup 1.5_1 or above
 - vulture-libtensorflow 0.4 or above
 
-#### fcontent_inspection
-- yara (libyara-dev) 3.1 or above
+**Each filter can have specific dependencies, see in their respective page**
 
 #### python dependency
 - python-daemon
