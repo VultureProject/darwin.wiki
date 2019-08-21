@@ -4,7 +4,7 @@
 This filter's goal is to inspect data provided to it, and find patterns using the [Yara](https://github.com/VirusTotal/yara/tree/master/libyara) engine.
 As of today (29^th of July, 2019), this filter only works in pair with Rsyslog and its impcap and mmdarwin modules.
 
-## Dependencies 
+## Dependencies
 - yara (libyara-dev) 3.1 or above
 
 ## Parameters
