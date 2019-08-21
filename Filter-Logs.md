@@ -15,7 +15,7 @@ Example of darwin configuration for this filter :
         "exec_path": "/path/to/darwin/build/darwin_logs",
         "config_file":"",
         "output": "NONE",
-        "next_filter": ""
+        "next_filter": "",
         "nb_thread": 1,
         "log_level": "DEBUG",
         "cache_size": 0
