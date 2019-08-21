@@ -1,7 +1,7 @@
 # Anomaly thread
 
 ## Description
-It's a filter that receive connection data, stock them in a redis. Every *5 minutes*, it fetch redis' data and apply an algorithm on it, to *detect anomalies* on it.
+It's a filter that receive connection data, stock them in a redis. Every *5 minutes*, it fetch redis' data and apply an algorithm on it, in order to *detect anomalies*.
 
 ### How it work : 
             
