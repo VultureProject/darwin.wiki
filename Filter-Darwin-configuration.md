@@ -27,15 +27,6 @@ Darwin configuration **MUST** be formatted as follow:
 
 ```json
 {
-  "reputation_1": {
-    "exec_path": "/home/darwin/filters/darwin_reputation",
-    "config_file": "/var/db/darwin/firehol_level1.mmdb",
-    "next_filter": "logs_1",
-    "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
   "session_1": {
     "exec_path": "/home/darwin/filters/darwin_session",
     "config_file": "/var/sockets/redis/redis.sock",
