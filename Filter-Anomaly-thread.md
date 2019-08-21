@@ -11,7 +11,9 @@ If enough data when anomaly thread query redis:
                         
 (redis) <---trim used data--- |anomaly thread| ---write results---> |log file|
                                       
-      
+## Dependencies
+* armadillo 9.400 or above
+* mlpack 3.0.1 or above
  
 ## Darwin configuration
 Example of darwin configuration for this filter :
