@@ -12,7 +12,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 
 **Each filter can have specific dependencies, see in their respective page**
 
-#### python dependency
+#### Python dependency
 - python-daemon
 
 ### Compilation
