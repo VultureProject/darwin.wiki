@@ -3,8 +3,7 @@
 ## Description
 It's a filter that apply algorithms on connection data, and find anomalies in this data.
 
-## Dependencies
-
+## Dependencies
 * armadillo 9.400 or above
 * mlpack 3.0.1 or above
 
