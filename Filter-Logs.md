@@ -3,6 +3,9 @@
 ## Description
 Dumb filter that write the body received in a redis and/or in a file.
 
+## Dependencies
+No specific dependencies
+
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
