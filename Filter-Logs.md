@@ -13,7 +13,7 @@ Example of darwin configuration for this filter :
 {
     "logs_1": {
         "exec_path": "/path/to/darwin/build/darwin_logs",
-        "config_file":"",
+        "config_file":"/path/to/conf/logs.conf",
         "output": "NONE",
         "next_filter": "",
         "nb_thread": 1,
