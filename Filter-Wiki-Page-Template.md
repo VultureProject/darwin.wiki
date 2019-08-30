@@ -26,7 +26,7 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*Config file example and description
+*Config file example and description*
 
 ## Body 
 ```
