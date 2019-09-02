@@ -41,7 +41,7 @@ Example :
 {
     "redis_socket_path": "/var/sockets/redis/redis.sock",
     "redis_list_name": "anomalyFilter",
-    "log_file_path": "/var/log/darwin/anomaly.log"
+    "log_file_path": "/var/log/darwin/alerts.log"
 }
 ```
 
