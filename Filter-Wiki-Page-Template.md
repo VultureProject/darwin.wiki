@@ -26,7 +26,16 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*Config file example and description*
+*  config_1 : _description_
+*  config_2 (optional) : _description_
+
+Example : 
+```json
+{
+    "config_1": "value 1",
+    "config_2": "value 2",
+}
+```
 
 ## Body 
 ```
