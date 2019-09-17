@@ -4,7 +4,7 @@
 Dumb filter that write the body received in a redis and/or in a file.
 
 ## Dependencies
-No specific dependencies
+* hiredis 0.13 or above
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
