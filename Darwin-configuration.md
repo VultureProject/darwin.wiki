@@ -6,20 +6,23 @@
 
 Each parameters are **mandatory**: 
 
-*  exec_path : the path to the filter
-*  config_file : the path for the filter's configuration
-*  next_filter : the next_filter called after this one, if the filter is called in *both* or *darwin* mode. 
-* nb_thread : the number of thread used by the filter 
-* output : which body the filter will send to the next filter. You can have :
-    * `RAW` : body received by the filter
-    * `PARSED` : body received by the filter after been parsed
-    * `LOG` : filter's result under log form (json)
-    * `NONE` : no body send
-* log_level : which level of log you want to have. You can have :
+*  **exec_path**: the path to the filter
+*  **config_file**: the path for the filter's configuration
+*  **next_filter**: the next_filter called after this one, if the filter is called in *both* or *darwin* mode
+* **nb_thread**: the number of thread used by the filter 
+* **output**: which body the filter will send to the next filter. You can have :
+    * `RAW`: body received by the filter
+    * `PARSED`: body received by the filter after been parsed
+    * `LOG`: filter's result under log form (json)
+    * `NONE`: no body send
+* **log_level**: which level of log you want to have. You can have :
     * `DEBUG`
     * `INFO`
+    * `WARNING` *(default)*
     * `CRITICAL`
     * `ERROR`
+* **cache_size**: Integer specifying the in-memory cache size *(default = 0)*
+* **threshold**: Integer specifying the minimum certitude at which the filter will output a log. If it's over 100, take the filter's default threshold *(default = 101)*
 
 ## Example
 
@@ -52,7 +55,8 @@ Darwin configuration **MUST** be formatted as follow:
     "output": "LOG",
     "cache_size": 0,
     "nb_thread": 5,
-    "log_level": "DEBUG"
+    "log_level": "DEBUG",
+    "threshold": 95
   },
   "anomaly_1": {
     "exec_path": "/home/darwin/filters/darwin_anomaly",
