@@ -10,10 +10,14 @@ It's a filter that receive connection data, stock them in a redis. Every *5 minu
 If enough data when anomaly thread query redis:      
                         
 (redis) <---trim used data--- |anomaly thread| ---write results---> |log file|
-                                      
+
+## Filter Code
+0x544D4C59
+                         
 ## Dependencies
 * armadillo 9.400 or above
 * mlpack 3.0.1 or above
+* hiredis 0.13 or above
  
 ## Darwin configuration
 Example of darwin configuration for this filter :
