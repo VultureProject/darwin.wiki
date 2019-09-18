@@ -3,6 +3,9 @@
 ## Description
 Dumb filter that write the body received in a redis and/or in a file.
 
+## Filter Code
+0x4C4F4753
+
 ## Dependencies
 * hiredis 0.13 or above
 
