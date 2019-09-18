@@ -11,9 +11,9 @@ As of today (29^th of July, 2019), this filter only works in pair with Rsyslog a
 Content_inspection supports a set of parameters, listed in a Json formatted file and given to the filter through the general [Darwin configuration file](filters/Darwin_configuration).
 The different parameters are:
  - **yaraScanType** (string, *default=none*): defines the scan type, can be either *stream* or *packet*.
+   - when set to **stream**, the filter will follow TCP streams and assemble packets to scan this reassembled stream.
+   - when set to **packet**, the filter will only scan each packet's data for matches
  - **yaraRuleFile** (string, *default=none*): full path to the yara rule file to be used by the Yara library (additional rules can be added by including the corresponding files to this "main" rule file).
-  - when set to **stream**, the filter will follow TCP streams and assemble packets to scan this reassembled stream.
-  - when set to **packet**, the filter will only scan each packet's data for matches
  - **yaraScanMaxSize** (int, *default=4096*): set the maximum buffer length to use for the scan (will only scan the first n bytes in packet scan type, and will create a buffer of n bytes for stream, that will be shifted for every new packet).
  - **maxConnections** (int, *default=8192*): when following streams, limits the number of concurrents network flows.
  - **streamStoreFolder** (string, *default=none*): this parameter should not be used most of the time, and could mostly be useful for developers. It gives the filter a folder path to store every recomposed stream it receives, this can be useful to recover full stream conversations for analysis, but will take a lot of disk space and IO.
