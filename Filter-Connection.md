@@ -11,7 +11,7 @@ If doesn't exist :  |connection filter| --add data--> |redis|
 0x636E7370
 
 ## Dependencies
-No dependencies
+* hiredis 0.13 or above
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
