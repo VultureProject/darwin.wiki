@@ -7,7 +7,6 @@ Welcome to the D.A.R.W.I.N. project documentation.
 - libmaxminddb 1.3.2 or above
 - libevent 2.1.8_1 or above
 - boost-libs 1.70.0 or above
-- faup 1.5_1 or above
 - vulture-libtensorflow 0.4 or above
 
 **Each filter can have specific dependencies, see in their respective page**
