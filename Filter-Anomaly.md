@@ -7,6 +7,9 @@ It's a filter that apply algorithms on connection data, and find anomalies in th
 * armadillo 9.400 or above
 * mlpack 3.0.1 or above
 
+## Filter Code
+0x414D4C59
+
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
