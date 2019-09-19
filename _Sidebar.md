@@ -22,3 +22,4 @@
   * [SPOE Data](https://github.com/VultureProject/darwin/wiki/HAProxy-SPOE-Data)
 * Contributions
   * [Executing a Python filter](https://github.com/VultureProject/darwin/wiki/Executing-Python-code)
+  * [Getting a Filter Code for your new filter](https://github.com/VultureProject/darwin/wiki/Filter-code-generation)
