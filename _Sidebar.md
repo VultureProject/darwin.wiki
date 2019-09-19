@@ -3,6 +3,7 @@
 * [Use Darwin With Python](https://github.com/VultureProject/darwin/wiki/Use-Darwin-with-Python-code)
 * [Management Socket](https://github.com/VultureProject/darwin/wiki/Management-socket)
 * [Rsyslog Configuration](https://github.com/VultureProject/darwin/wiki/Rsyslog-configuration)
+* [Workflow](https://github.com/VultureProject/darwin/wiki/Workflow)
 * Filters
   * [Anomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
   * [TAnomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
