@@ -14,7 +14,7 @@
   * [Logs](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
   * [DGA](https://github.com/VultureProject/darwin/wiki/Filter-DGA)
   * [End](https://github.com/VultureProject/darwin/wiki/Filter-End)
-  * [HostLookUp](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
+  * [HostLookup](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
   * [Reputation](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
   * [(Coming) Session](https://github.com/VultureProject/darwin/wiki/Filter-Session)
 * HAproxy
