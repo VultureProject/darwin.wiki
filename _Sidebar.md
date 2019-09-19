@@ -6,6 +6,7 @@
 * [Workflow](https://github.com/VultureProject/darwin/wiki/Workflow)
 * [Automated Testing](https://github.com/VultureProject/darwin/wiki/Automated-Functional-Testing)
 * Filters
+  * [Summary](https://github.com/VultureProject/darwin/wiki/Filters-Summary)
   * [Template](https://github.com/VultureProject/darwin/wiki/Filter-Wiki-Page-Template)
   * [Anomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
   * [TAnomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
