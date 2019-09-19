@@ -6,6 +6,7 @@
 * [Workflow](https://github.com/VultureProject/darwin/wiki/Workflow)
 * [Automated Testing](https://github.com/VultureProject/darwin/wiki/Automated-Functional-Testing)
 * Filters
+
   * [Template](https://github.com/VultureProject/darwin/wiki/Filter-Wiki-Page-Template)
   * [Anomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
   * [TAnomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
@@ -13,6 +14,12 @@
   * [Content Inspection](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
   * [Logs](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
   * [DGA](https://github.com/VultureProject/darwin/wiki/Filter-DGA)
+  * [(Coming) End](https://github.com/VultureProject/darwin/wiki/Filter-End)
+  * [(Coming) HostLookUp](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
+  * [(Coming) Reputation](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
+  * [(Coming) Session](https://github.com/VultureProject/darwin/wiki/Filter-Session)
+  * [(Coming) User Agent](https://github.com/VultureProject/darwin/wiki/Filter-User-Agent)
+
 * HAproxy
   * [General Configuration](https://github.com/VultureProject/darwin/wiki/HAProxy-configuration)
   * [SPOE Data](https://github.com/VultureProject/darwin/wiki/HAProxy-SPOE-Data)
