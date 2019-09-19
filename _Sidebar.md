@@ -9,6 +9,7 @@
   * [Connection](https://github.com/VultureProject/darwin/wiki/Filter-Connection)
   * [Content Inspection](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
   * [Logs](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
+  * [DGA](https://github.com/VultureProject/darwin/wiki/Filter-DGA)
 * HAproxy
   * [General Configuration](https://github.com/VultureProject/darwin/wiki/HAProxy-configuration)
   * [SPOE Data](https://github.com/VultureProject/darwin/wiki/HAProxy-SPOE-Data)
