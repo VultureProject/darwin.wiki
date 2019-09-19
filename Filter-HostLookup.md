@@ -1,22 +1,22 @@
 # Filter Name
 
 ## Description
-_Short description_
+Detect if a received host is in a trusted database
 
 ## Filter Code
-_filter_code_
+0x66726570
 
 ## Dependencies
-* _dependencies_, _version_
+No dependencies
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
 ```json
 {
-    "filter_1": {
-        "exec_path": "/path/to/darwin/build/darwin_filter",
-        "config_file":"/path/to/filter.conf",
+    "hostlookup_1": {
+        "exec_path": "/path/to/darwin/build/darwin_hostlookup",
+        "config_file":"/path/to/fhostlookup.conf",
         "output": "LOG",
         "next_filter": "",
         "nb_thread": 1,
@@ -26,30 +26,30 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  config_1 : _description_
-*  config_2 (optional) : _description_
+*  database : a path to a test file describing the trusted hosts, each line correspond to a host.
 
 Example : 
 ```json
 {
-    "config_1": "value 1",
-    "config_2": "value 2",
+    "database": "/path/to/database.txt",
 }
 ```
 
 ## Body 
 ```
-_body to send_
+[ 
+   [<host>], [..] 
+]
 ```
+Where <host> is a string.
 
 ### Example 
 Here is an example of a body:
 ```json
-_example_
+[ 
+   ["host_1"], ["host_2"] 
+]
 ```
 
 ## Results
-_certitudes returned_
-
-
-_default threshold_
+Send back certitude 0 or 100. 100 for host found in the database, 0 else. For example we can have [0, 100] for the body precised upside.
