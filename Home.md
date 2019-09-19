@@ -9,7 +9,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 - boost-libs 1.70.0 or above
 - vulture-libtensorflow 0.4 or above
 
-**Each filter can have specific dependencies, see in their respective page**
+:exclamation: **Each filter can have specific dependencies, see in their respective page**
 
 #### Python dependency
 - python-daemon
