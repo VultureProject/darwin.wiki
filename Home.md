@@ -13,6 +13,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 
 #### Python dependency
 - python-daemon
+- psutil
 
 ### Compilation
 - gcc/g++ version 8.3.0 or above
