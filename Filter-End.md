@@ -1,22 +1,22 @@
 # Filter Name
 
 ## Description
-_Short description_
+A dummy filter that sets in redis the key "darwin_${evt_id}" with the number of certitudes received from the previous filter as value.
 
 ## Filter Code
-_filter_code_
+0x72657075
 
 ## Dependencies
-* _dependencies_, _version_
+No dependencies
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
 ```json
 {
-    "filter_1": {
-        "exec_path": "/path/to/darwin/build/darwin_filter",
-        "config_file":"/path/to/filter.conf",
+    "end_1": {
+        "exec_path": "/path/to/darwin/build/darwin_end",
+        "config_file":"/path/to/fend.conf",
         "output": "LOG",
         "next_filter": "",
         "nb_thread": 1,
@@ -26,30 +26,17 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  config_1 : _description_
-*  config_2 (optional) : _description_
+*  redis_socket_path : the redis' socket in which the filter will stock the data
 
 Example : 
 ```json
 {
-    "config_1": "value 1",
-    "config_2": "value 2",
+    "redis_socket_path": "/var/sockets/redis/redis.sock",
 }
 ```
 
 ## Body 
-```
-_body to send_
-```
-
-### Example 
-Here is an example of a body:
-```json
-_example_
-```
+No body required 
 
 ## Results
-_certitudes returned_
-
-
-_default threshold_
+Forward the certitudes received from the previous filter.
