@@ -1,6 +1,6 @@
 * [Home](https://github.com/VultureProject/darwin/wiki)
 * [Darwin Configuration](https://github.com/VultureProject/darwin/wiki/Darwin-configuration)
-* [Use Darwin With Python](https://github.com/VultureProject/darwin/wiki/Use-Darwin-with-Python-code)
+* [Connect to Darwin with Python](https://github.com/VultureProject/darwin/wiki/Connect-to-Darwin-with-Python)
 * [Management Socket](https://github.com/VultureProject/darwin/wiki/Management-socket)
 * [Rsyslog Configuration](https://github.com/VultureProject/darwin/wiki/Rsyslog-configuration)
 * [Workflow](https://github.com/VultureProject/darwin/wiki/Workflow)
