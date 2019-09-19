@@ -4,19 +4,19 @@
 _Short description_
 
 ## Filter Code
-_filter_code_
+0x73657373
 
 ## Dependencies
-* _dependencies_, _version_
+* hiredis 0.13 or above
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
 ```json
 {
-    "filter_1": {
-        "exec_path": "/path/to/darwin/build/darwin_filter",
-        "config_file":"/path/to/filter.conf",
+    "session_1": {
+        "exec_path": "/path/to/darwin/build/darwin_fsession",
+        "config_file":"/path/to/fsession.conf",
         "output": "LOG",
         "next_filter": "",
         "nb_thread": 1,
@@ -26,14 +26,12 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  config_1 : _description_
-*  config_2 (optional) : _description_
+*  redis_socket_path : the redis's socket 
 
 Example : 
 ```json
 {
-    "config_1": "value 1",
-    "config_2": "value 2",
+   "redis_socket_path": "/var/sockets/redis/redis.sock",
 }
 ```
 
