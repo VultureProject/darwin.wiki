@@ -17,7 +17,6 @@
   * [HostLookUp](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
   * [(Coming) Reputation](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
   * [(Coming) Session](https://github.com/VultureProject/darwin/wiki/Filter-Session)
-  * [(Coming) User Agent](https://github.com/VultureProject/darwin/wiki/Filter-User-Agent)
 * HAproxy
   * [General Configuration](https://github.com/VultureProject/darwin/wiki/HAProxy-configuration)
   * [SPOE Data](https://github.com/VultureProject/darwin/wiki/HAProxy-SPOE-Data)
