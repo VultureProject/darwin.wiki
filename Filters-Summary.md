@@ -1,9 +1,9 @@
 * :ok_hand: **TESTED AND APPROVED**
+   * [CONNECTION](https://github.com/VultureProject/darwin/wiki/Filter-Connection)
  
 * :thinking: **TO BE TESTED**
    * [ANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
    * [TANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
-   * [CONNECTION](https://github.com/VultureProject/darwin/wiki/Filter-Connection)
    * [CONTENT_INSPECTION](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
    * [LOGS](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
    * [END](https://github.com/VultureProject/darwin/wiki/Filter-End)
