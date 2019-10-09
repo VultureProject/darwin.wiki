@@ -12,7 +12,7 @@ _Note: Only tested on FreeBSD 12_
 
 ## Running test
 
-_For some tests you **MUST** have a Redis configure to run on `/var/sockets/redis/redis.sock`_
+_For some tests you **MUST** have a Redis configured to run on `/var/sockets/redis/redis.sock`_
 
 ```bash
 cd tests/
