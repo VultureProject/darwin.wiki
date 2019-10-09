@@ -135,3 +135,54 @@ if __name__ == "__main__":
 
     print("Note: you can read test_error.log for more details", file=stderr)
 ```
+
+## Misc
+
+### Redis configuration example
+
+Inspired by [Vulture](https://github.com/VultureProject/vulture-base)
+
+```
+# Run in background
+daemonize no
+unixsocket /var/sockets/redis/redis.sock
+unixsocketperm 760
+
+appendonly yes
+
+# PID file and port used
+pidfile /var/run/redis/redis.pid
+port 6379
+bind 127.0.0.1
+
+# Close the connection after a client is idle for N seconds
+timeout 5
+tcp-backlog 1024
+tcp-keepalive 60
+
+# Logging
+loglevel warning
+logfile /var/log/redis/redis.log
+
+databases 1
+
+# Save data on disk
+save 900 1
+save 300 10
+save 60 10000
+
+# Maximum speed
+stop-writes-on-bgsave-error no
+
+# The filename where to dump the DB
+dir /var/db/redis/
+dbfilename dump.rdb
+rdbcompression yes
+rdbchecksum yes
+
+# Define Redis as a LRU cache
+# If the max memory is reached, old keys are removed to accept new keys
+maxmemory 1024mb
+
+protected-mode yes
+```
