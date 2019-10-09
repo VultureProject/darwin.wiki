@@ -7,6 +7,8 @@ _Note: Only tested on FreeBSD 12_
 ## Dependencies
 
 * Python 3.6.9 or above
+  * [Darwin client python](https://github.com/VultureProject/darwin-client-python)
+  * redis 3.3.8 or above
 * Darwin dependencies
 * Redis 4.0.14 or above
 
