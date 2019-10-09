@@ -7,8 +7,12 @@ _Note: Only tested on FreeBSD 12_
 ## Dependencies
 
 * Python 3.6.9 or above
+* Darwin dependencies
+* Redis 4.0.14 or above
 
 ## Running test
+
+_For some tests you **MUST** have a Redis configure to run on `/var/sockets/redis/redis.sock`_
 
 ```bash
 cd tests/
@@ -23,16 +27,24 @@ You can configure the testing paths in `tests/conf.py`
 
 Options:
 * **MANAGEMENT_SOCKET_PATH** _(string)_: Path to the manager's UNIX socket
+* **FILTER_SOCKETS_DIR** _(string)_: Directory containing darwin's UNIX sockets
+* **FILTER_PIDS_DIR** _(string)_: Directory containing darwin's PID files
 * **DEFAULT_CONFIGURATION_PATH** _(string)_: Path to the temporary darwin configuration _(should be removed automatically after the test end)_
 * **DEFAULT_MANAGER_PATH** _(string)_: Path to the manager.py
 * **DEFAULT_FILTER_PATH** _(string)_: Path to the darwin filter directory
+* **DEFAULT_PYTHON_EXEC** _(string)_: Path to the python executable used to launch the manager
+* **VALGRIND_MEMCHECK** _(bool)_: Enable or disable valgrind tests on filters _(Note: disable on BSD systems)_
 
 Example:
 ```python
 MANAGEMENT_SOCKET_PATH = '/var/sockets/darwin/darwin.sock'
+FILTER_SOCKETS_DIR = "/var/sockets/darwin/"
+FILTER_PIDS_DIR = "/var/run/darwin/"
 DEFAULT_CONFIGURATION_PATH = '/tmp/darwin.conf'
 DEFAULT_MANAGER_PATH = '/home/darwin/manager/manager.py'
 DEFAULT_FILTER_PATH = '/home/darwin/filters/'
+DEFAULT_PYTHON_EXEC = 'python3'
+VALGRIND_MEMCHECK = False
 ```
 
 ## Developing test
@@ -45,6 +57,7 @@ They are available in `tests/tools/`.
 Available tools:
 * **output**: methods used to print a test result
 * **darwin_utils**: methods used to configure, start and stop darwin
+* **filter**: Filter object used to manage filter execution and configuration
 
 ### Modules
 
