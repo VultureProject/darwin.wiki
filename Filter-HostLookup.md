@@ -68,6 +68,6 @@ Send back certitude 0 or 100. 100 for trusted host found in the database, 0 else
 
 
 if **output** is set to LOGS:
-```json
+```
 {"evt_id": <uuid>, "time": "<ISO8601>", "filter": "hostlookup", "host": "<domain>", "certitude": <certitude>}
 ```
