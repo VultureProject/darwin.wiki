@@ -26,14 +26,26 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  database : a path to a test file describing the trusted hosts, each line correspond to a host.
 
-Example : 
 ```json
 {
     "database": "/path/to/database.txt",
 }
 ```
+
+*  database : file describing the trusted hosts, 
+   *  Each line correspond to a host
+   *  All endlines accepted (LF, CR, CRLF)
+   *  Tabs, blank lines and blanck spaces ignored
+
+Database example : 
+```
+host1
+host2
+   host3
+ host  4
+```
+Will produce this list of trusted hosts : ["host1", "host2", "host3", "host4"]
 
 ## Body 
 ```
