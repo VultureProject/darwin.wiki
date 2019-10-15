@@ -14,6 +14,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 #### Python dependency
 - python-daemon
 - psutil
+- redis (for tests only)
 
 ### Compilation
 - gcc/g++ version 8.3.0 or above
