@@ -12,20 +12,15 @@ Request:
 }
 ```
 
-Response example (this one is deprecated since 0.2, need to implement new monitoring):
+Response example:
 
 ```json
 {
-  "example_1337": {
-    "available_threads": 5, 
-    "working_threads": 3
-  }, 
-  "example_7070": {
-    "available_threads": 2,
-    "working_threads": 0
-  }
+  "hostlookup_1": {"status": "running"},
+  "logs_1": null
 }
 ```
+Here *hostlookup_1* works correctly, but *logs_1* is not running
 
 #### Filters Update
 
@@ -37,8 +32,8 @@ Request:
 {
   "type": "update_filters",
   "filters": [
-    "example_1337",
-    "example_7070"
+    "hostlookup_1",
+    "logs_1"
   ]
 }
 ``` 
@@ -59,10 +54,7 @@ Response (*only sent when update is finished, it may take a few moments*):
 {
   "status": "KO",
   "errors": [
-    {
-      "filter": "example_1337",
-      "error": "Filter not existing"
-    }
+    {"filter": "logs_1", "error": "PID file not accessible"}
   ]
 }
 ```
