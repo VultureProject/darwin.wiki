@@ -21,7 +21,8 @@ Response example:
 }
 ```
 Here *hostlookup_1* works correctly, but *logs_1* is not running.
-valid values for **status** are *starting*, *configuring* and *running*.
+
+Valid values for **status** are *starting*, *configuring* and *running*.
 
 #### Filters Update
 
