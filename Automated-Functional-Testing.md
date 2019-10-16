@@ -11,6 +11,7 @@ _Note: Only tested on FreeBSD 12_
   * redis 3.3.8 or above
 * Darwin dependencies
 * Redis 4.0.14 or above
+* Valgrind _(if you plan to use it)_
 
 ## Running test
 
