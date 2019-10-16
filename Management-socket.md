@@ -20,7 +20,8 @@ Response example:
   "logs_1": null
 }
 ```
-Here *hostlookup_1* works correctly, but *logs_1* is not running
+Here *hostlookup_1* works correctly, but *logs_1* is not running.
+valid values for **status** are *starting*, *configuring* and *running*.
 
 #### Filters Update
 
