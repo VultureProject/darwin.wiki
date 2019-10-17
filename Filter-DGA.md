@@ -61,6 +61,6 @@ Here is an example of a body:
 
 ## Results
 if **output** is set to LOGS:
-```json
+```
 {"evt_id": <uuid>, "time": "<ISO8601>", "filter": "dga", "domain": "<domain>", "dga_prob": <certitude>}
 ```
