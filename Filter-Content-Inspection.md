@@ -56,6 +56,9 @@ And the parameters for the general Darwin configuration file:
 
 
 ## Rsyslog input
+
+**WARNING: this filter cannot work with the python client, and can't receive bulk call. Please use it only with Rsyslog and provided configuration below !**
+
 ### Modules necessary
 To work alongside this filter, Rsyslog must be used with those compiled modules:
 - impcap
