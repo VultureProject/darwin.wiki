@@ -7,8 +7,6 @@
    * [ANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
    * [TANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
    * [CONTENT_INSPECTION](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
-   * [END](https://github.com/VultureProject/darwin/wiki/Filter-End)
-   * [REPUTATION](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
    * [SESSION](https://github.com/VultureProject/darwin/wiki/Filter-Session)
 
 * :balloon: **TO BE EVOLVED**
@@ -17,3 +15,5 @@
 
 * :no_good_woman: **OBSOLETE**
    * USER AGENT
+   * [END](https://github.com/VultureProject/darwin/wiki/Filter-End)
+   * [REPUTATION](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
