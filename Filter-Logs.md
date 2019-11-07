@@ -1,7 +1,7 @@
 # Logs filter
 
 ## Description
-Dumb filter that write the body received in a redis and/or in a file.
+Dumb filter that write the body received in Redis and/or in a file.
 
 ## Filter Code
 0x4C4F4753
@@ -26,19 +26,21 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file
-* redis_socket_path : the redis in which the filter will write
-* redis_list_name : the redis' key under which the filter will write 
-* log_file_path : the log in which the filter will write
+* redis_socket_path: the Redis in which the filter will write
+* redis_list_name: the Redis' key under which the filter will write
+* redis_channel_name: the Redis' channel to write the message to
+* log_file_path: the log in which the filter will write
 
+You need to provide at least \<log_file_path\> and/or \<redis_socket_path\>.
 
-You need to precise at least either \<redis_socket_path\> and \<redis_list_name\> (will write only in a redis), or \<log_file_path\> (will write only in a file). You can precise both.
-
+If \<redis_socket_path\> is provided, you need to also provide \<redis_list_name\> and/or \<redis_channel_name\>.
 
 
 ```json
 {
     "redis_socket_path": "/var/sockets/redis/redis.sock",
     "redis_list_name": "logs_darwin",
+    "redis_chanle_name": "darwin.logs",
     "log_file_path": "/var/log/darwin/logs.log"
 }
 ```
