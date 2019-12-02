@@ -4,105 +4,6 @@ There are 2 supported formats for the configuration: "legacy" and "v2".
 
 **Configuration files are validated and should respect formats described below.**
 
-# "Legacy" Configuration format
-This type of format was the first format to be implemented in Darwin. It is described here and still supported, but v2 should be preferred over this one (especially if some capabilities such as stats reporting are required by the user).
-
-## Parameters
-
-This file format should be a list of named objects, with the key being the name of the filter.
-
-_mandatory parameters are prepended with a "*", field type and defaults (if present) are described in []._
-
-*  ***exec_path** [string]: the path to the filter
-*  ***config_file** [string]: the path for the filter's configuration
-*  **next_filter** [string]: the next_filter called after this one, if the filter is called in *both* or *darwin* mode
-* **nb_thread** [number, 5]: the number of thread spawned by the filter (between 1 and 100)
-* **output** [string, "NONE"]: which body the filter will send to the next filter. You can have :
-    * `RAW`: body received by the filter
-    * `PARSED`: body received by the filter after been parsed
-    * `LOG`: filter's result under log form (json)
-    * `NONE`: no body send
-* **log_level** [string, "WARNING"]: which level of log you want to have. You can have :
-    * `DEBUG`
-    * `INFO`
-    * `WARNING`
-    * `CRITICAL`
-    * `ERROR`
-* **cache_size** [number, 0]: Integer specifying the in-memory number of cache entries, but this might not be used by the filter (check filters' documentation for details)
-* **threshold** [number, 100]: Integer specifying the minimum certitude at which the filter will output an alert, 100 being the (inclusive) maximum.
-
-## Example
-
-This is an example legacy configuration:
-```json
-{
-  "session_1": {
-    "exec_path": "/home/darwin/filters/darwin_session",
-    "config_file": "/var/sockets/redis/redis.sock",
-    "next_filter": "logs_1",
-    "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
-  "user_agent_1": {
-    "exec_path": "/home/darwin/filters/darwin_user_agent",
-    "config_file": "/home/darwin/conf/fuseragent/fuseragent.conf",
-    "next_filter": "logs_1",
-    "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
-  "dga_1": {
-    "exec_path": "/home/darwin/filters/darwin_dga",
-    "config_file": "/home/darwin/conf/fdga/fdga.conf",
-    "next_filter": "logs_1",
-    "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG",
-    "threshold": 95
-  },
-  "anomaly_1": {
-    "exec_path": "/home/darwin/filters/darwin_anomaly",
-    "config_file": "/home/darwin/conf/fanomaly/fanomaly.conf",
-    "next_filter": "logs_1",
-    "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
-  "logs_1": {
-    "exec_path": "/home/darwin/filters/darwin_logs",
-    "config_file": "/home/darwin/conf/flogs/flogs.conf",
-    "next_filter": "end_1",
-    "output": "NONE",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
-  "end_1": {
-    "exec_path": "/home/darwin/filters/darwin_end",
-    "config_file": "/var/sockets/redis/redis.sock",
-    "next_filter": "",
-    "output": "NONE",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  },
-  "ftanomaly_1": {
-    "exec_path": "/home/darwin/filters/darwin_tanomaly",
-    "config_file": "/home/darwin/conf/ftanomaly/ftanomaly.conf",
-    "next_filter": "",
-    "output": "NONE",
-    "cache_size": 0,
-    "nb_thread": 5,
-    "log_level": "DEBUG"
-  }
-}
-```
-
 # "v2" configuration format
 This format resembles the first one, but the json filters are objects contained in a list without variable keys.
 
@@ -230,6 +131,105 @@ This is an example v2 configuration:
           "permissions": 640
       },
       "interval": 5
+  }
+}
+```
+
+# "Legacy" Configuration format
+This type of format was the first format to be implemented in Darwin. It is described here and still supported, but v2 should be preferred over this one (especially if some capabilities such as stats reporting are required by the user).
+
+## Parameters
+
+This file format should be a list of named objects, with the key being the name of the filter.
+
+_mandatory parameters are prepended with a "*", field type and defaults (if present) are described in []._
+
+*  ***exec_path** [string]: the path to the filter
+*  ***config_file** [string]: the path for the filter's configuration
+*  **next_filter** [string]: the next_filter called after this one, if the filter is called in *both* or *darwin* mode
+* **nb_thread** [number, 5]: the number of thread spawned by the filter (between 1 and 100)
+* **output** [string, "NONE"]: which body the filter will send to the next filter. You can have :
+    * `RAW`: body received by the filter
+    * `PARSED`: body received by the filter after been parsed
+    * `LOG`: filter's result under log form (json)
+    * `NONE`: no body send
+* **log_level** [string, "WARNING"]: which level of log you want to have. You can have :
+    * `DEBUG`
+    * `INFO`
+    * `WARNING`
+    * `CRITICAL`
+    * `ERROR`
+* **cache_size** [number, 0]: Integer specifying the in-memory number of cache entries, but this might not be used by the filter (check filters' documentation for details)
+* **threshold** [number, 100]: Integer specifying the minimum certitude at which the filter will output an alert, 100 being the (inclusive) maximum.
+
+## Example
+
+This is an example legacy configuration:
+```json
+{
+  "session_1": {
+    "exec_path": "/home/darwin/filters/darwin_session",
+    "config_file": "/var/sockets/redis/redis.sock",
+    "next_filter": "logs_1",
+    "output": "LOG",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
+  },
+  "user_agent_1": {
+    "exec_path": "/home/darwin/filters/darwin_user_agent",
+    "config_file": "/home/darwin/conf/fuseragent/fuseragent.conf",
+    "next_filter": "logs_1",
+    "output": "LOG",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
+  },
+  "dga_1": {
+    "exec_path": "/home/darwin/filters/darwin_dga",
+    "config_file": "/home/darwin/conf/fdga/fdga.conf",
+    "next_filter": "logs_1",
+    "output": "LOG",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG",
+    "threshold": 95
+  },
+  "anomaly_1": {
+    "exec_path": "/home/darwin/filters/darwin_anomaly",
+    "config_file": "/home/darwin/conf/fanomaly/fanomaly.conf",
+    "next_filter": "logs_1",
+    "output": "LOG",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
+  },
+  "logs_1": {
+    "exec_path": "/home/darwin/filters/darwin_logs",
+    "config_file": "/home/darwin/conf/flogs/flogs.conf",
+    "next_filter": "end_1",
+    "output": "NONE",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
+  },
+  "end_1": {
+    "exec_path": "/home/darwin/filters/darwin_end",
+    "config_file": "/var/sockets/redis/redis.sock",
+    "next_filter": "",
+    "output": "NONE",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
+  },
+  "ftanomaly_1": {
+    "exec_path": "/home/darwin/filters/darwin_tanomaly",
+    "config_file": "/home/darwin/conf/ftanomaly/ftanomaly.conf",
+    "next_filter": "",
+    "output": "NONE",
+    "cache_size": 0,
+    "nb_thread": 5,
+    "log_level": "DEBUG"
   }
 }
 ```
