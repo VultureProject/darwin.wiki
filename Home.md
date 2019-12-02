@@ -8,10 +8,13 @@ Welcome to the D.A.R.W.I.N. project documentation.
 
 :exclamation: **Each filter can have specific dependencies, see in their respective page**
 
-#### Python dependency
+#### Python dependencies
 - python-daemon
 - psutil
 - redis (for tests only)
+- jsonschema
+
+_Every required dependency should be listed for you in manager/requirements.txt_
 
 ### Compilation
 - gcc/g++ version 8.3.0 or above
