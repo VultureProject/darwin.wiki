@@ -1,26 +1,27 @@
-* [Home](https://github.com/VultureProject/darwin/wiki)
-* [Darwin Configuration](https://github.com/VultureProject/darwin/wiki/Darwin-configuration)
-* [Connect to Darwin with Python](https://github.com/VultureProject/darwin/wiki/Connect-to-Darwin-with-Python)
-* [Management Socket](https://github.com/VultureProject/darwin/wiki/Management-socket)
-* [Rsyslog Configuration](https://github.com/VultureProject/darwin/wiki/Rsyslog-configuration)
-* [Workflow](https://github.com/VultureProject/darwin/wiki/Workflow)
-* [Automated Testing](https://github.com/VultureProject/darwin/wiki/Automated-Functional-Testing)
-* [Filters](https://github.com/VultureProject/darwin/wiki/Filters-Summary)
-  * [Template](https://github.com/VultureProject/darwin/wiki/Filter-Wiki-Page-Template)
-  * [Anomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
-  * [TAnomaly](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
-  * [Connection](https://github.com/VultureProject/darwin/wiki/Filter-Connection)
-  * [Content Inspection](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
-  * [Logs](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
-  * [DGA](https://github.com/VultureProject/darwin/wiki/Filter-DGA)
-  * [End](https://github.com/VultureProject/darwin/wiki/Filter-End)
-  * [HostLookup](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
-  * [Reputation](https://github.com/VultureProject/darwin/wiki/Filter-Reputation)
-  * [(Coming) Session](https://github.com/VultureProject/darwin/wiki/Filter-Session)
+* [[Home]]
+* [[Darwin Configuration]]
+* [[Connect to Darwin with Python]]
+* [[Management Socket]]
+* [[Statistics]]
+* [[Rsyslog Configuration]]
+* [[Workflow]]
+* [[Automated Testing|automated functional testing]]
+* [[Filters|Filters Summary]]
+  * [[Template|filter wiki page template]]
+  * [[Anomaly|filter anomaly]]
+  * [[TAnomaly|filter anomaly thread]]
+  * [[Connection|filter Connection]]
+  * [[Content Inspection|filter Content Inspection]]
+  * [[Logs|filter Logs]]
+  * [[DGA|filter DGA]]
+  * [[End|filter End]]
+  * [[HostLookup|filter HostLookup]]
+  * [[Reputation|filter Reputation]]
+  * [[(Coming) Session|filter Session]]
 * HAproxy
-  * [General Configuration](https://github.com/VultureProject/darwin/wiki/HAProxy-configuration)
-  * [SPOE Data](https://github.com/VultureProject/darwin/wiki/HAProxy-SPOE-Data)
+  * [[General Configuration|haproxy configuration]]
+  * [[SPOE Data|haproxy spoe data]]
 * Contributions
-  * [Executing a Python filter](https://github.com/VultureProject/darwin/wiki/Executing-Python-code)
-  * [Getting a Filter Code for your new filter](https://github.com/VultureProject/darwin/wiki/Filter-code-generation)
-  * [Using the Redis Manager](https://github.com/VultureProject/darwin/wiki/Redis-Management)
+  * [[Executing a Python filter|executing python code]]
+  * [[Getting a Filter Code for your new filter|filter code generation]]
+  * [[Using the Redis Manager|redis management]]
