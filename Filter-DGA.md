@@ -29,14 +29,22 @@ Example of darwin configuration for this filter :
 ### Config file 
 *  token_map_path : full path to the *.csv* file making the correspondence between the characters found in the domain and a token
 *  model_path : full path to the *.pb* file representing the IA model (Tensorflow model)
-*  max_tokens (optional) : max number of tokens to take into account when tokenizing domain name (see *token_map_path*)
+*  max_tokens _(optional)_ : max number of tokens to take into account when tokenizing domain name (see *token_map_path*)
+*  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
+*  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
+*  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
+*  log_file_path _(optional)_ : the path in which the filter will write raised alerts
 
 Example : 
 ```json
 {
     "model_path": "/home/darwin/conf/fdga/model.pb",
     "token_map_path": "/home/darwin/conf/fdga/tokens.csv",
-    "max_tokens": 150
+    "max_tokens": 150,
+    "redis_socket_path": "/var/sockets/redis/redis.sock",
+    "alert_redis_list_name": "darwin_alerts",
+    "alert_redis_channel_name": "darwin.alerts",
+    "log_file_path": "/var/log/darwin/alerts.log"
 }
 ```
 
