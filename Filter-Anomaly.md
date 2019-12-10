@@ -27,7 +27,20 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-No config file needed.
+*  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
+*  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
+*  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
+*  log_file_path _(optional)_ : the path in which the filter will write it's results 
+
+Example : 
+```json
+{
+    "redis_socket_path": "/var/sockets/redis/redis.sock",
+    "alert_redis_list_name": "darwin_alerts",
+    "alert_redis_channel_name": "darwin.alerts",
+    "log_file_path": "/var/log/darwin/alerts.log"
+}
+```
 
 ## Body 
 ```
