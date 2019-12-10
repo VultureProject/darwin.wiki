@@ -5,6 +5,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 ### Running
 - Python 3.5.3 or above
 - boost-libs 1.70.0 or above
+- hiredis 0.13.3 or above
 
 :exclamation: **Each filter can have specific dependencies, see in their respective page**
 
