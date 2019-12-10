@@ -17,6 +17,7 @@
   * [[End|filter End]]
   * [[HostLookup|filter HostLookup]]
   * [[Reputation|filter Reputation]]
+  * [[Test|Test]]
   * [[(Coming) Session|filter Session]]
 * HAproxy
   * [[General Configuration|haproxy configuration]]
