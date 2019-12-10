@@ -21,6 +21,10 @@ The different parameters are:
  - **maxConnections** (int, *default=8192*): when following streams, limits the number of concurrents network flows.
  - **streamStoreFolder** (string, *default=none*): this parameter should not be used most of the time, and could mostly be useful for developers. It gives the filter a folder path to store every recomposed stream it receives, this can be useful to recover full stream conversations for analysis, but will take a lot of disk space and IO.
  - **maxMemoryUsage** (int, *default=1024*): this parameter is used by the memory management system to cap the amount of memory used by the filter: to improve efficienty, the content inspection filter creates pools of object to use and/or reuse during workflows. As such, one can set the size allocated to pools to limit the memory taken by them. **This does in no way represent the full memory usage taken by the filter, and will only permit coarse memory upper limit**. the parameter sets the limit in MegaBytes (MB).
+ - **redis_socket_path** (string) _(optional)_ : the redis in which the filter will stock the data
+ - **alert_redis_list_name** (string) _(optional)_ : the key under which the filter will stock the raised alerts in the redis
+ - **alert_redis_channel_name** (string) _(optional)_ : the redis channel in which the raised alerts will be publish
+ - **log_file_path** (string) _(optional)_ : the path in which the filter will write raised alerts 
 
 For the filter to start, at least **yaraScanType** or **streamStoreFolder** should be given.
 If **yaraScanType** is given, **yaraRuleFile** should also be given.
@@ -33,7 +37,11 @@ Here is an example of a configuration file specific to content_inspection:
     "yaraRuleFile": "/etc/darwin/rules",
     "yaraScanType": "stream",
     "yaraScanMaxSize": 20000,
-    "maxMemoryUsage": 560
+    "maxMemoryUsage": 560,
+    "redis_socket_path": "/var/sockets/redis/redis.sock",
+    "alert_redis_list_name": "darwin_alerts",
+    "alert_redis_channel_name": "darwin.alerts",
+    "log_file_path": "/var/log/darwin/alerts.log"
 }
 ```
 
