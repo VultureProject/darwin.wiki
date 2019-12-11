@@ -147,7 +147,7 @@ _mandatory parameters are prepended with a "*", field type and defaults (if pres
 *  ***exec_path** [string]: the path to the filter
 *  ***config_file** [string]: the path for the filter's configuration
 *  **next_filter** [string]: the next_filter called after this one, if the filter is called in *both* or *darwin* mode
-* **nb_thread** [number, 5]: the number of thread spawned by the filter (between 1 and 100)
+* **nb_thread** [number/valid-number-string, 5]: the number of thread spawned by the filter (between 1 and 100)
 * **output** [string, "NONE"]: which body the filter will send to the next filter. You can have :
     * `RAW`: body received by the filter
     * `PARSED`: body received by the filter after been parsed
@@ -159,7 +159,7 @@ _mandatory parameters are prepended with a "*", field type and defaults (if pres
     * `WARNING`
     * `CRITICAL`
     * `ERROR`
-* **cache_size** [number, 0]: Integer specifying the in-memory number of cache entries, but this might not be used by the filter (check filters' documentation for details)
+* **cache_size** [number/valid-number-string, 0]: Integer specifying the in-memory number of cache entries, but this might not be used by the filter (check filters' documentation for details)
 * **threshold** [number, 100]: Integer specifying the minimum certitude at which the filter will output an alert, 100 being the (inclusive) maximum.
 
 ## Example
@@ -181,8 +181,8 @@ This is an example legacy configuration:
     "config_file": "/home/darwin/conf/fuseragent/fuseragent.conf",
     "next_filter": "logs_1",
     "output": "LOG",
-    "cache_size": 0,
-    "nb_thread": 5,
+    "cache_size": "0",
+    "nb_thread": "5",
     "log_level": "DEBUG"
   },
   "dga_1": {
