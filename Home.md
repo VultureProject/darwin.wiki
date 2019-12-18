@@ -12,7 +12,7 @@ Welcome to the D.A.R.W.I.N. project documentation.
 #### Python dependencies
 - python-daemon
 - psutil
-- redis (for tests only)
+- redis
 - jsonschema
 
 _Every required dependency should be listed for you in manager/requirements.txt_
