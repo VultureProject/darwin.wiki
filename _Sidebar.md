@@ -16,6 +16,7 @@
   * [[DGA|filter DGA]]
   * [[End|filter End]]
   * [[HostLookup|filter HostLookup]]
+  * [[Sofa|filter Sofa]]
   * [[Reputation|filter Reputation]]
   * [[Test|Test]]
   * [[(Coming) Session|filter Session]]
