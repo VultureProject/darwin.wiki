@@ -46,3 +46,12 @@ Optional arguments:
 
 `-l {DEBUG,INFO,WARNING,ERROR,CRITICAL}`, `--log-level {DEBUG,INFO,WARNING,ERROR,CRITICAL}`
 Set log level to DEBUG, INFO, WARNING (default), ERROR or CRITICAL.
+
+`-p PREFIX_DIRECTORIES`
+Set the prefix used for darwin files, default : /var
+
+`-s SUFFIX_DIRECTORIES`
+Set the suffix used for darwin files, default : /darwin
+
+`--no-suffix-directories`
+If no suffix wanted for darwin files
