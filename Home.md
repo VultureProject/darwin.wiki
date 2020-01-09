@@ -34,7 +34,12 @@ the service script. It handles the following commands: `start`, `stop`,
 
 *Use this for debug purpose only.*
 
-Usage: `manager.py [-h] [-l {DEBUG,INFO,WARNING,ERROR,CRITICAL}] config_file`
+Usage: 
+```
+manager.py [-h] [-l {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
+[-p PREFIX_DIRECTORIES]
+[-s SUFFIX_DIRECTORIES | --no-suffix-directories] config-file
+```
 
 Positional arguments:
 
