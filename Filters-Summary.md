@@ -2,10 +2,10 @@
    * [CONNECTION](https://github.com/VultureProject/darwin/wiki/Filter-Connection)
    * [HOSTLOOKUP](https://github.com/VultureProject/darwin/wiki/Filter-HostLookup)
    * [LOGS](https://github.com/VultureProject/darwin/wiki/Filter-Logs)
+   * [TANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
  
 * :thinking: **TO BE TESTED**
    * [ANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly)
-   * [TANOMALY](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread)
    * [CONTENT_INSPECTION](https://github.com/VultureProject/darwin/wiki/Filter-Content-Inspection)
    * [SESSION](https://github.com/VultureProject/darwin/wiki/Filter-Session)
 
