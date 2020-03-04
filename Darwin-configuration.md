@@ -37,8 +37,8 @@ _mandatory parameters are prepended with a "*", field type and defaults (if pres
     * **unix_path** [string]: the fullpath to the Redis unix socket
     * **ip** [string]: the IP of the Redis server
     * **port** [number, depends on **ip**]: the port of the server
-    * ***channel** [string, mandatory if no 'list']: the channel on which to publish
-    * ***list** [string, mandatory if no 'channel']: the list on which to append
+    * ***channel** [string, mandatory if no **list**]: the channel on which to publish
+    * ***list** [string, mandatory if no **channel**]: the list on which to append
   * **file** [object]: report stats on a file:
     * **filepath** [string]: the fullpath to the file
     * **permissions** [number, 640]: the permissions to set if the file is created
