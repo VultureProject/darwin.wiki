@@ -5,7 +5,7 @@ There are 2 supported formats for the configuration: "legacy" and "v2".
 **Configuration files are validated and should respect formats described below.**
 
 # "v2" configuration format
-This format resembles the first one, but the json filters are objects contained in a list without variable keys.
+This format resembles legacy, but the json filters are objects contained in a list without variable keys.
 
 ## Parameters
 
@@ -37,6 +37,8 @@ _mandatory parameters are prepended with a "*", field type and defaults (if pres
     * **unix_path** [string]: the fullpath to the Redis unix socket
     * **ip** [string]: the IP of the Redis server
     * **port** [number, depends on **ip**]: the port of the server
+    * ***channel** [string, mandatory if no 'list']: the channel on which to publish
+    * ***list** [string, mandatory if no 'channel']: the list on which to append
   * **file** [object]: report stats on a file:
     * **filepath** [string]: the fullpath to the file
     * **permissions** [number, 640]: the permissions to set if the file is created
@@ -124,7 +126,8 @@ This is an example v2 configuration:
   "report_stats": {
       "redis": {
           "ip": "127.0.0.1",
-          "port": 6379
+          "port": 6379,
+          "channel": "darwin.stats"
       },
       "file": {
           "filepath": "/tmp/darwin-stats",
