@@ -7,7 +7,9 @@ It's a filter that apply algorithms on connection data, and find anomalies in th
 0x414D4C59
 
 ## Dependencies
-* armadillo 9.400 or above
+* armadillo 9.400 or above, with:
+  * lapack (preferably lapacke)
+  * blas (preferably openblas)
 * mlpack 3.0.1 or above
 
 ## Darwin configuration
