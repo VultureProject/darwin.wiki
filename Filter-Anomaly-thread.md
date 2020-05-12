@@ -15,9 +15,10 @@ If enough data when anomaly thread query redis:
 0x544D4C59
                          
 ## Dependencies
-* armadillo 9.400 or above
+* armadillo 9.400 or above, with:
+  * lapack (preferably lapacke)
+  * blas (preferably openblas)
 * mlpack 3.0.1 or above
-* hiredis 0.13 or above
  
 ## Darwin configuration
 Example of darwin configuration for this filter :
