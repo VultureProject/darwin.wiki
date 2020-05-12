@@ -8,7 +8,7 @@ The DGA filter aims to detect [Domain Generation Algorithms](https://en.wikipedi
 
 ## Dependencies
 * faup, 1.5_1 or above
-* tensorflow, 1.13 (FreeBSD package provided in [Vulture Repository](https://download.vultureproject.org/v4/12.0/release/))
+* tensorflow (c++ libs, static or shared), 1.13 (FreeBSD package provided in [Vulture Repository](https://download.vultureproject.org/v4/12.0/release/))
 
 ## Darwin configuration
 Example of darwin configuration for this filter :
