@@ -1,7 +1,7 @@
 # Filter Name
 
 ## Description
-Detect if a received host is in a trusted database
+Detect if a received entry is in a malicious database.
 
 ## Filter Code
 0x66726570
@@ -26,10 +26,7 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  database : file describing the trusted hosts, 
-   *  Each line correspond to a host
-   *  All endlines accepted (LF, CR, CRLF)
-   *  Tabs, blank lines and blanck spaces ignored
+*  database : file describing the malicious entries
 *  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
 *  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
 *  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
@@ -47,35 +44,49 @@ Example:
 ```
 
 Database example : 
+```json
+{
+    "feed_name": "suspicious_hosts",
+    "data": [
+        {"entry": "bad_host_1", "score": 42},
+        {"entry": "bad_host_2", "score": 100},
+        {"entry": "bad_host_3"}
+    ]
+}
 ```
-host1
-host2
-   host3
- host  4
-```
-Will produce this list of trusted hosts : ["host1", "host2", "host3", "host4"]
+_Note:_
+_Default score is 100. If not provided or not between 0 and 100 default will be used._
+_If not `feed_name`, `data` or valid entry is provided the filter will stop._
 
 ## Body 
 ```
 [ 
-   [<host>], [..] 
+   [<entry>], [..] 
 ]
 ```
-Where <host> is a string.
+Where <entry> is a string.
 
 ### Example 
 Here is an example of a body:
 ```json
 [ 
-   ["host_1"], ["host_2"] 
+   ["good_host_1"], ["bad_host_2"] 
 ]
 ```
 
 ## Results
-Send back certitude 0 or 100. 100 for trusted host found in the database, 0 else. For example we can have [0, 100] for the body precised upside.
+Send back a certitude between 0 and 100 corresponding to the score associated to the entry.
+A score equal to 0 should mean the entry sent is not in the database.
+For example we can have [0, 100] for the body given above.
 
-
-if **output** is set to LOGS:
+The raised alert will be in the following JSON format:
 ```
-{"evt_id": <uuid>, "time": "<ISO8601>", "filter": "hostlookup", "host": "<domain>", "certitude": <certitude>}
+{
+  "evt_id": "<uuid>",
+  "time": "<ISO8601>",
+  "filter": "hostlookup",
+  "entry": "<entry>",
+  "feed": "<feed_name>",
+  "certitude": <certitude>
+}
 ```
