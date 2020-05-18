@@ -54,7 +54,7 @@ This is an example v2 configuration:
     {
       "name": "session_1",
       "exec_path": "/home/darwin/filters/darwin_session",
-      "config_file": "/var/sockets/redis/redis.sock",
+      "config_file": "/home/darwin/conf/fsession/fsession.conf",
       "next_filter": "logs_1",
       "output": "LOG",
       "cache_size": 0,
@@ -105,7 +105,7 @@ This is an example v2 configuration:
     {
       "name": "end_1",
       "exec_path": "/home/darwin/filters/darwin_end",
-      "config_file": "/var/sockets/redis/redis.sock",
+      "config_file": "/home/darwin/conf/fsession/fend.conf",
       "next_filter": "",
       "output": "NONE",
       "cache_size": 0,
@@ -172,7 +172,7 @@ This is an example legacy configuration:
 {
   "session_1": {
     "exec_path": "/home/darwin/filters/darwin_session",
-    "config_file": "/var/sockets/redis/redis.sock",
+    "config_file": "/home/darwin/conf/fsession/fsession.conf",
     "next_filter": "logs_1",
     "output": "LOG",
     "cache_size": 0,
@@ -218,7 +218,7 @@ This is an example legacy configuration:
   },
   "end_1": {
     "exec_path": "/home/darwin/filters/darwin_end",
-    "config_file": "/var/sockets/redis/redis.sock",
+    "config_file": "/home/darwin/conf/fend/fend.conf",
     "next_filter": "",
     "output": "NONE",
     "cache_size": 0,
