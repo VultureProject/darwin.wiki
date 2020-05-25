@@ -27,6 +27,7 @@ Example of darwin configuration for this filter :
 ```
 ### Config file 
 *  database : file describing the malicious entries
+*  db_type _(optional)_: the database type, either `text` or `json`. _Default is `text`_.
 *  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
 *  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
 *  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
@@ -43,7 +44,15 @@ Example:
 }
 ```
 
-Database example : 
+Text Database example : 
+```
+bad_host_1
+  bad_host_2
+
+bad_host_3  
+```
+
+JSON Database example : 
 ```json
 {
     "feed_name": "suspicious_hosts",
@@ -57,6 +66,7 @@ Database example :
 _Note:_
 _Default score is 100. If not provided or not between 0 and 100 default will be used._
 _If not `feed_name`, `data` or valid entry is provided the filter will stop._
+_For the `text` databases the feed name is the file name without extension (for backward compatibility)._
 
 ## Body 
 ```
