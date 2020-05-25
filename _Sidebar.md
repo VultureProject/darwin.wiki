@@ -6,6 +6,7 @@
 * [[Rsyslog Configuration]]
 * [[Workflow]]
 * [[Automated Testing|automated functional testing]]
+* [[Available Docker images|Docker]]
 * [[Filters|Filters Summary]]
   * [[Template|filter wiki page template]]
   * [[Anomaly|filter anomaly]]
