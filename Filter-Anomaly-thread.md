@@ -121,7 +121,7 @@ Instead when the thread find an anomaly, write logs.
 Example of log:
 ```json
 { 
-    "time": "2019-07-31UTC12:54:15+0000",
+    "time": "<ISO8601>",
     "anomaly": {
         "ip": "10.5.22.144",
         "udp_nb_host": 16.000000,
