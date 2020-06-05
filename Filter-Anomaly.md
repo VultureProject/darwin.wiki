@@ -100,7 +100,7 @@ If the **LOG** output is precised in the *darwin configuration*, the body send b
 ```json
 { 
     "evt_id": "<header's_evt_id>",
-    "time": "2019-07-31T12:54:15Z",
+    "time": "<ISO8601>",
     "anomaly": {
         "ip": "10.5.22.144",
         "udp_nb_host": 16.000000,
