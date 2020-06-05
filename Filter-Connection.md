@@ -84,7 +84,7 @@ If the **LOG** output is precised in the *darwin configuration*, the body send b
 ```json
 { 
     "evt_id": "<header's_evt_id>",
-    "time": "2019-07-31T12:54:15Z",
+    "time": "<ISO8601>",
     "filter": "connection",
     "connection" : "172.17.10.12;172.17.10.12;1",
     "certitude": 0
