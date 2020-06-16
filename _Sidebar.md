@@ -17,6 +17,7 @@
   * [[Sofa|filter Sofa]]
   * [[TAnomaly|filter anomaly thread]]
   * [[Test|Test]]
+  * [[Yara|filter yara]]
   * [[(Coming) Session|filter Session]]
   * [[(Obsolete) End|filter End]]
   * [[(Obsolete) Logs|filter Logs]]
