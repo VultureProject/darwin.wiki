@@ -65,13 +65,14 @@ Refer to [the yara documentation](https://yara.readthedocs.io/en/stable/writingr
 
 ## Body
 There are 2 possibilities when sending data to the fyara filter:
+
 **sending a raw string**
 ```
 [ 
    [<entry>], [..] 
 ]
 ```
-Where <entry> is the string to scan.
+Where \<entry\> is the string to scan.
 
 **sending an encoded string**
 ```
@@ -79,13 +80,13 @@ Where <entry> is the string to scan.
    [<entry>, <encoding>], [..] 
 ]
 ```
-Where <entry> is the string to scan and <encoding> either *hex* or *base64* (case-insensitive).
+Where \<entry\> is the string to scan and \<encoding\> either *hex* or *base64* (case-insensitive).
 
 ### Example 
 Here is an example of a raw body:
 ```json
 [ 
-   ["this is a string to match"], ["X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*"] 
+   ["this is a string with \"quotes\" to match"], ["X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*"] 
 ]
 ```
 
@@ -99,6 +100,7 @@ And here is an example of an encoded body:
 ## Results
 Sends back either 0 or 100 as certitude, if the entry matched a rule or not.
 A score equal to 0 should mean the entry sent did not match any rule.
+A value of 101 means something went wrong during parsing or scanning, please check darwin.log to get more information.
 
 The raised alert will be in the following JSON format:
 ```
