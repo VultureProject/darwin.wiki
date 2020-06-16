@@ -12,12 +12,12 @@ It can scan data passed as-is, or decode hex- or base64-encoded chunks to perfor
 
 ## Dependencies
 ### Compilation
-yara developpement package >= 3.11.0
-openssl/libssl developpment files >= 1.1
+- yara developpement package >= 3.11.0
+- openssl/libssl developpment files >= 1.1
 
 ### Runtime
-yara library >= 3.11.0 (if filter was linked dynamically)
-openssl/libssl >= 1.1
+- yara library >= 3.11.0 (if filter was linked dynamically)
+- openssl/libssl >= 1.1
 
 
 ## Darwin configuration
