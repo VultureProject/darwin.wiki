@@ -2,7 +2,7 @@
 
 Darwin developers uses a simple python tester for functional testing.
 
-_Note: Only tested on FreeBSD 12_
+_Note: Only tested on FreeBSD 12/HBSD 12.1_
 
 ## Dependencies
 
