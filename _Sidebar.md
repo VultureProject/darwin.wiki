@@ -23,6 +23,8 @@
   * [[(Obsolete) End|filter End]]
   * [[(Obsolete) Logs|filter Logs]]
   * [[(Obsolete) Reputation|filter Reputation]]
+* Tools
+  * [[Reconciler|reconciler]]
 * HAproxy
   * [[General Configuration|haproxy configuration]]
   * [[SPOE Data|haproxy spoe data]]
