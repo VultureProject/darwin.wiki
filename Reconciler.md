@@ -1,10 +1,8 @@
-# Reconciler
-
-## Description
+# Description
 The Reconciler is a "stand-alone" python tool to add context to generated Darwin alerts.
 It connects to sources and destinations to wait for new alerts, get additional context, add it to the alert, and add the alert to the configured destinations.
 
-## Managers
+# Managers
 The Reconciler possess a set of "Managers", those managers' goal is to connect to sources and destinations to get information from/write results to.
 There are currently 2 managers developed, with different level of implementation/different capabilities:
 - a Redis Manager
@@ -16,10 +14,10 @@ There are currently 2 managers developed, with different level of implementation
 - a File Manager
   - able to write reconciled alerts to a file
 
-## Executable
+# Executable
 Although the tool is able to be imported as a module, it is also developed to work as a stand-alone executable.
 
-### Parameters
+## Parameters
 The parameters can be accessed by providing the `-h` argument, and are:
 - `configuration_file` [*mandatory*]: the path to the json configuration file (documented below)
 - `-v` [*optional*]: the flag to increase verbosity (default is **ERROR**)
@@ -29,7 +27,7 @@ The parameters can be accessed by providing the `-h` argument, and are:
 - `-l logfile` [*optional*]: the path to the log file to use to write logs to
 - `-c` [*optional, advanced*]: tells the program the connected Redis are part of a cluster (behaviour documented below)
 
-### Configuration file
+## Configuration file
 Configuration file allows to set the different managers for each step of the process (getting alerts, getting context, and writing alerts).
 
 The different objects possible are:
@@ -88,7 +86,7 @@ example:
 }
 ```
 
-### Clustering
+## Clustering
 When working on high constraints environment, Redis server can be shared and clustered.
 
 To allow correct behaviour and reliability of the tool, the argument `-c`/`--clustering` can be provided to tell the program to discover each Redis infrastructures, connect to masters, and remember replicas as fallbacks.
@@ -99,5 +97,5 @@ This behaviour can cover almost all regular cases encountered, but not everyone:
 
 If two or more servers are part of the cluster when the tool is launched, it will most likely be able to update to the updated architecture by using old servers that were already present at the time of start, but it won't if replicas were absent during startup. **In this case a restart of the tool will most likely be necessary to ensure best reliability**.
 
-## Module
+# Module
 This tool is designed to be available as an external module imported to an existing python codebase, there are some caveats when using and configuring the module, but documentation and example (through the main function) can be found in the source code 
