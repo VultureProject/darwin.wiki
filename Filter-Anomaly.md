@@ -29,8 +29,8 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file 
-*  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
-*  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
+*  redis_socket_path _(optional)_ : the redis in which the filter will store the data
+*  alert_redis_list_name _(optional)_ : the key under which the filter will store the raised alerts in the redis
 *  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
 *  log_file_path _(optional)_ : the path in which the filter will write it's results 
 
