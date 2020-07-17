@@ -134,6 +134,17 @@ Example of log:
 }
 ```
 
+## Alert Details
+```
+"details": {
+    "udp_nb_host": <float, number of unique host connected via udp>,
+    "udp_nb_port": <float, number of unique port connected via udp>,
+    "tcp_nb_host": <float, number of unique host connected via tcp>,
+    "tcp_nb_port": <float, number of unique port connected via tcp>,
+    "distance": <float, distance to the closest normal asset>
+}
+```
+
 ## Configuration with Rsyslog
 
 ### Modules necessary
