@@ -100,3 +100,11 @@ The raised alert will be in the following JSON format:
   "certitude": <certitude>
 }
 ```
+
+## Alert Details
+```
+"details": {
+    "feed": "<the_threat_intell_feed_name>",
+    "description": "<threat_description>"
+}
+```
