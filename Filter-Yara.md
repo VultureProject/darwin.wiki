@@ -118,3 +118,10 @@ The raised alert will be in the following JSON format:
 }
 ```
 **WARNING** due to current caching limitations, the *yara* object in raised alert won't be present in alert if cache is activated and entry was already scanned (cache hit)!
+
+## Alert Details
+```
+"details": {
+    "rules": ["<yara_rule>", "<yara_rule>", ...]
+}
+```
