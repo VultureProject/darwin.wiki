@@ -2,6 +2,7 @@
 * [[Darwin Configuration]]
 * [[Connect to Darwin with Python]]
 * [[Management Socket]]
+* [[Alert Format]]
 * [[Statistics]]
 * [[Rsyslog Configuration]]
 * [[Workflow]]
