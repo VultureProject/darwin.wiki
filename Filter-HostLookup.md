@@ -27,7 +27,7 @@ Example of darwin configuration for this filter :
 ```
 ### Config file 
 *  database : file describing the malicious entries
-*  db_type _(optional)_: the database type, either `text` or `json`. _Default is `text`_.
+*  db_type _(optional)_: the database type, either `text`, `rsyslog` or `json`. _Default is `text`_.
 *  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
 *  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
 *  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
@@ -63,10 +63,15 @@ JSON Database example :
     ]
 }
 ```
+
+Rsyslog Database example:
+
+_Please follow [this documentation](https://www.rsyslog.com/doc/master/configuration/lookup_tables.html) to learn more about this database format._
+
 _Note:_
-_Default score is 100. If not provided or not between 0 and 100 default will be used._
-_If not `feed_name`, `data` or valid entry is provided the filter will stop._
-_For the `text` databases the feed name is the file name without extension (for backward compatibility)._
+- _Default score is 100. If not provided or not between 0 and 100 default will be used._
+- _If not `feed_name`, `data` or valid entry is provided the filter will stop._
+- _For the `text` databases the feed name is the file name without extension (for backward compatibility)._
 
 ## Body 
 ```
