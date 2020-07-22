@@ -105,6 +105,8 @@ Response (*only sent when update is finished, it may take a few moments*):
 }
 ```
 
+#### Diff update
+
 The command can also be used without specifying the *filters* key (or leaving it empty). In that case, the manager will analyse the difference between its currently launched filters' names and the ones in the loaded configuration file. Every new filter name will be considered new and started, and every name disappearing will be considered old and the corresponding filter will be stopped.
 
 **WARNING: as such, this option will only detect new and deleted entries, based on their NAME => if a filter's option is simply modified without changing its name, the user should still call the command while specifying the filter name to ensure proper reloading!**
