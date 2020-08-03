@@ -8,7 +8,7 @@ As of today (29^th of July, 2019), this filter only works in pair with Rsyslog a
 0x79617261
 
 ## Dependencies
-- yara (libyara-dev) 3.1 or above
+- yara (libyara-dev) 3.1 or above, and 4.x
 
 ## Parameters
 Content_inspection supports a set of parameters, listed in a Json formatted file and given to the filter through the general [Darwin configuration file](filters/Darwin_configuration).
