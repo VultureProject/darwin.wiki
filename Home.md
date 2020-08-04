@@ -10,7 +10,6 @@ Welcome to the D.A.R.W.I.N. project documentation.
 :exclamation: **Each filter can have specific dependencies, see in their respective page**
 
 #### Python dependencies
-- python-daemon
 - psutil
 - redis
 - jsonschema
