@@ -1,25 +1,25 @@
 # Anomaly thread
 
 ## Description
-It's a filter that receive connection data, stock them in a redis. Every *5 minutes*, it fetch redis' data and apply an algorithm on it, in order to *detect anomalies*.
+It's a filter that receives connection data, stocks them in a redis. Every *5 minutes*, it fetches redis' data and applies an algorithm on it, in order to *detect anomalies*.
 
-### How it work : 
-            
+### How it work :
+ 
 ---data---> |anomaly filter| ---add---> (redis) <---query every 5min--- |anomaly thread|
 
-If enough data when anomaly thread query redis:      
-                        
+If enough data when anomaly thread query redis:
+
 (redis) <---trim used data--- |anomaly thread| ---write results---> |log file|
 
 ## Filter Code
 0x544D4C59
-                         
+
 ## Dependencies
 * armadillo 9.400 or above, with:
   * lapack (preferably lapacke)
   * blas (preferably openblas)
 * mlpack 3.0.1 or above
- 
+
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
@@ -36,13 +36,13 @@ Example of darwin configuration for this filter :
     }
 }
 ```
-### Config file 
+### Config file
 *  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
 *  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
 *  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
-*  log_file_path _(optional)_ : the path in which the filter will write it's results 
+*  log_file_path _(optional)_ : the path in which the filter will write it's results
 
-Example : 
+Example :
 ```json
 {
     "redis_socket_path": "/var/sockets/redis/redis.sock",
@@ -52,7 +52,7 @@ Example :
 }
 ```
 
-Example (legacy) : 
+Example (legacy) :
 ```json
 {
     "redis_socket_path": "/var/sockets/redis/redis.sock",
@@ -61,7 +61,7 @@ Example (legacy) :
 }
 ```
 
-## Body 
+## Body
 ```json
 [ 
       ["<net_src_ip>","<net_dst_ip>","<net_dst_port>","<ip_proto>"], 
@@ -71,7 +71,6 @@ Example (legacy) :
 *or*
 ```json
 {
-    "learning_mode": "<mode>",
     "data": [ 
                 ["<net_src_ip>","<net_dst_ip>","<net_dst_port>","<ip_proto>"], 
                 [...] 
@@ -80,12 +79,11 @@ Example (legacy) :
 ```
 * Where *ip_proto* need to represent either udp (17), tcp (6), icmp(1). If it's icmp, no need for the field *net_dst_port*.
 * *mode* can be either **on**, if you want to start the thread, or **off**, if you want to stop it.
-* *learning_mode* and *data* are both optional
 
 ### Example 
 If you just want to send some data to the filter :
 ```json
-[     
+[
     ["73.90.76.52","99.184.81.66","1017","17"],
     ["250.230.92.234","54.220.65.198","2922","6"],
     ["171.104.231.132","0.127.226.192","467","17"],
@@ -106,13 +104,6 @@ If you just want to send some data to the filter :
     ["128.72.180.29","253.81.68.206","1195","17"],
     ["143.92.16.229","142.228.238.233","705","17"]
 ]
-```
-
-If you want to start the thread :
-```json
-{
-   "learning_mode": "on"
-}
 ```
 
 ## Results
