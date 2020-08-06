@@ -78,7 +78,7 @@ Example (legacy) :
             ]
 }
 ```
-* Where *ip_proto* need to represent either udp (6), tcp (17), icmp(1). If it's icmp, no need for the field *net_dst_port*.
+* Where *ip_proto* need to represent either udp (17), tcp (6), icmp(1). If it's icmp, no need for the field *net_dst_port*.
 * *mode* can be either **on**, if you want to start the thread, or **off**, if you want to stop it.
 * *learning_mode* and *data* are both optional
 
