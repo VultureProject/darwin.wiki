@@ -54,7 +54,7 @@ Example :
       [..] 
 ]
 ```
-Each array provided need **at least 10 lines** of data.
+Each array provided need **more than 10 lines** of data.
 
 ### Example 
 Here is an example of a body:
