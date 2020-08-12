@@ -61,7 +61,7 @@ Here is an example of a body:
 ```json
 [ 
    [     
-      ["20.245.247.107",16,29,100,99,98],
+      ["20.245.247.107",160,290,1000,990,980],
       ["219.218.162.234",90,27,40,96,82],
       ["186.128.98.80",84,11,20,87,59],
       ["168.84.159.133",44,67,84,78,35],
@@ -93,29 +93,37 @@ Here is an example of a body:
 
 ## Results
 Send back certitude 0 or 100. 100 for anomaly found in the data cluster, 0 else.
-For example we can have `[0, 100]` for the body precised upside.
+For example we can have `[100, 0]` for the body precised upside.
 
 If the **LOG** output is precised in the *darwin configuration*, the body send by the filter will be for example : 
 
 ```json
-{ 
-    "evt_id": "<header's_evt_id>",
-    "time": "<ISO8601>",
-    "anomaly": {
-        "ip": "10.5.22.144",
-        "udp_nb_host": 16.000000,
-        "udp_nb_port": 2.000000,
-        "tcp_nb_host": 520.000000,
-        "tcp_nb_port": 4.000000,
-        "icmp_nb_host": 0.000000,
-        "distance": 624.351380
-    }
+{
+  "alert_type": "darwin",
+  "alert_subtype": "anomaly",
+  "alert_time": "2020-08-11T18:49:58Z",
+  "level": "high",
+  "rule_name": "Abnormal Number of Unique Port Connexion",
+  "tags": ["attack.discovery", "attack.t1046", "attack.command_and_control", "attack.defense_evasion", "attack.t1205"],
+  "entry": "20.245.247.107",
+  "score": 100,
+  "evt_id": "f49ffb06-288d-48a6-92b7-09d2e709208e",
+  "details": {
+    "ip": "20.245.247.107",
+    "udp_nb_host": 160.000000,
+    "udp_nb_port": 290.000000,
+    "tcp_nb_host": 1000.000000,
+    "tcp_nb_port": 990.000000,
+    "icmp_nb_host": 980.000000,
+    "distance": 1611.169966
+  }
 }
 ```
 
 ## Alert Details
 ```
 "details": {
+    "ip": <string, suspected IP>, 
     "udp_nb_host": <float, number of unique host connected via udp>,
     "udp_nb_port": <float, number of unique port connected via udp>,
     "tcp_nb_host": <float, number of unique host connected via tcp>,
