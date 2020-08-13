@@ -20,6 +20,7 @@
   * [[TAnomaly|filter anomaly thread]]
   * [[Test|Test]]
   * [[Yara|filter yara]]
+  * [[Buffer|filter buffer]]
   * [[(Coming) Session|filter Session]]
   * [[(Obsolete) End|filter End]]
   * [[(Obsolete) Logs|filter Logs]]
