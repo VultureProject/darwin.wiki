@@ -1,7 +1,7 @@
 # Filter Buffer
 
 ## Description
-This filter receives logs, stores them in redis, and send them at the right moment to the right filter connected in output. Its main uses are, waiting a certain amount of time and send all logs received during this time, or waiting to have enough logs before sending them.
+This filter receives logs, stores them in redis, and sends them at the right moment to the right filter connected in output. Its main uses are, waiting a certain amount of time and send all logs received during this time (set _interval_ to what you need and _required_log_lines_ to 1), or waiting to have enough logs before sending them (set a low _interval_ and _required_log_lines_ to what you need), or you can make a mix of both (set _interval_ and _required_log_lines_ to what you need). _Interval_ and _required_log_lines_ are set in Buffer's config file, see **Config** section of this wiki page.
 
 ## Filter Code
 0x62756672
@@ -12,7 +12,7 @@ No specific dependencies
 ## Darwin configuration
 Example of darwin configuration for this filter :
 
-Note that, for this filter, next_filter, nb_thread and cache_size are mandatory (for legacy) but have no impact on filter's behavior.
+Note that, for this filter, _next_filter_, _nb_thread_ and _cache_size_ are mandatory (for legacy) but <ins>have no impact on filter's behavior</ins>.
 
 ```json
 {
