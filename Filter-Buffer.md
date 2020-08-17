@@ -59,8 +59,8 @@ For example, an input_format for a <ins>sofa connection</ins> would be: (see sof
 }
 ```
 
-For each connection between Buffer Filter and another Filter, you need to provide to Buffer the same data than you would have provide to the according Filter. Except for Anomaly Filter.
-For Anomaly connection you need to provide the same data as for **Tanomaly**.
+For each connection between Buffer Filter and another Filter, you need to provide to Buffer the same data than you would have provide to the according Filter. Except for Anomaly Filter.  
+For an Anomaly connection you need to provide the same data as for Tanomaly.  
 
 For example, an input_format for an <ins>anomaly connection</ins> would be: (see tanomaly filter doc -> body)
 
@@ -76,16 +76,16 @@ For example, an input_format for an <ins>anomaly connection</ins> would be: (see
 ```
 
 
-Outputs :   
-outputs: An array of json objects, containing configs to connect to output filters.  
+**Outputs** :   
+_outputs_: An array of json objects, containing configs to connect to output filters.  
 Each object contains:  
-* filter_type: f + filter_name (for now: fanomaly or fsofa)
-* filter_socket_path: the socket of the filter receiving the resulting output
-* interval: the interval (in seconds) between two sending tries (sent only if there is more logs than required_log_lines)
-* required_log_lines: the number of required logs before sending to output filter
-* redis_lists: an array of json objects containing a source and a list name (see Body section of this doc)
-    * source: a source name which will always be the first element of a log line (empty source in config will match all sources in body)
-    * name: the name of the redis storage associated to the source. 
+* _filter_type_: f + filter_name (for now: fanomaly or fsofa)
+* _filter_socket_path_: the socket of the filter receiving the resulting output
+* _interval_: the interval (in seconds) between two sending tries (sent only if there is more logs than required_log_lines)
+* _required_log_lines_: the number of required logs before sending to output filter
+* _redis_lists_: an array of json objects containing a source and a list name (see Body section of this doc)
+    * _source_: a source name which will always be the first element of a log line (empty source in config will match all sources in body)
+    * _name_: the name of the redis storage associated to the source. 
 
 ```json
 {
@@ -126,10 +126,12 @@ Each object contains:
 }
 ```
 In the above example, a log line from:
-* source_1 will be stored in anomaly_list_1 AND sofa_list_1
-* source_2 will be stored in anomaly_list_2
-* source_3 will be stored in sofa_list_3  
-Additionally, all log lines will end up in sofa_list_all.
+* <ins>source_1</ins> will be stored in <ins>anomaly_list_1</ins> **AND** <ins>sofa_list_1</ins>
+* <ins>source_2</ins> will be stored in <ins>anomaly_list_2</ins>
+* <ins>source_3</ins> will be stored in <ins>sofa_list_3</ins>  
+Additionally, all log lines will end up in <ins>sofa_list_all</ins>.  
+
+Any filter linked to a buffer will get from a log line only the data that it needs to perform, not paying attention to other data in log line. The only error handling is made on the **type** of the data, the <ins>content inspection is left to the output filter</ins>.
 
 You can have several filters in output, all of them having one or more source/name redis storage pair(s).  
 Here is a complete config file example:
