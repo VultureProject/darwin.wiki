@@ -134,7 +134,8 @@ Additionally, all log lines will end up in _sofa_list_all_.
 Any filter linked to a buffer will get from a log line only the data that it needs to perform, not paying attention to other data in log line. The **only error handling** is made on the **type** of the data, the <ins>content inspection is left to the output filter</ins>.
 
 You can have several filters in output, all of them having one or more source/name redis storage pair(s).  
-Here is a complete config file example:
+
+<ins>Here is a complete config file example:</ins>  
 
 ```json
 {
@@ -222,7 +223,7 @@ Every line from body must start by the source and contain as many elements as in
 An empty source in the body will only trigger empty sources in output config.  
 
 ### Example 
-Here is an example of a body:
+<ins>Here is an example of a body:</ins>
 ```
 [
     ["source_1", "127.0.0.1", "127.0.0.4", "22", "6"],
