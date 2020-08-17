@@ -62,7 +62,7 @@ For example, an input_format for a <ins>sofa connection</ins> would be: (see sof
 For each connection between Buffer Filter and another Filter, you need to provide to Buffer the same data than you would have provide to the according Filter. Except for Anomaly Filter.  
 For an Anomaly connection you need to provide the same data as for Tanomaly.  
 
-For example, an input_format for an <ins>anomaly connection</ins> would be: (see tanomaly filter doc -> body)
+For example, an input_format for an <ins>anomaly connection</ins> would be: (see [Tanomaly documentation](https://github.com/VultureProject/darwin/wiki/Filter-Anomaly-thread#body))
 
 ```json
 {
