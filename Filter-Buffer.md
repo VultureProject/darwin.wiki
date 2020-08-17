@@ -131,7 +131,7 @@ In the above example, a log line from:
 * _source_3_ will be stored in _sofa_list_3_  
 Additionally, all log lines will end up in _sofa_list_all_.  
 
-Any filter linked to a buffer will get from a log line only the data that it needs to perform, not paying attention to other data in log line. The only error handling is made on the **type** of the data, the <ins>content inspection is left to the output filter</ins>.
+Any filter linked to a buffer will get from a log line only the data that it needs to perform, not paying attention to other data in log line. The **only error handling** is made on the **type** of the data, the <ins>content inspection is left to the output filter</ins>.
 
 You can have several filters in output, all of them having one or more source/name redis storage pair(s).  
 Here is a complete config file example:
@@ -196,7 +196,7 @@ Here is a complete config file example:
 ## Body 
 
 Unlike the other filters, the content of the body will change depending on the buffer's config.  
-If we take this input_format as an example:  
+<ins>If we take this input_format as an example:</ins>  
 
 ```json
 {
@@ -209,8 +209,7 @@ If we take this input_format as an example:
 }
 ```
 
-The body would look like this:
-
+<ins>The body would look like this:</ins>  
 ```
 [
     ["<source>", "<net_src_ip>", "<net_dst_ip">, <"net_dst_port">, "<ip_proto>"],
@@ -218,8 +217,8 @@ The body would look like this:
 ]
 ```
 
-The order in the input_format has no importance as long as you keep the same order in the body.  
-Every body line must start by the source and contain as many elements as in the config input_format part (+1 for source).  
+The order in the input_format has no importance **as long as you keep the same order in the body**.  
+Every line from body must start by the source and contain as many elements as in the config input_format part (+1 for source).  
 An empty source in the body will only trigger empty sources in output config.  
 
 ### Example 
