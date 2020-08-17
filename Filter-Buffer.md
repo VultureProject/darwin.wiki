@@ -28,10 +28,10 @@ Note that, for this filter, _next_filter_, _nb_thread_ and _cache_size_ are mand
 }
 ```
 ### Config file 
-The config file is made of 3 parts: The redis config, input format and outputs.
+The config file is made of 3 parts: The <ins>redis</ins> config, <ins>input format</ins> and <ins>outputs</ins>.
 
-Redis : 
-redis_socket_path: The redis server on which to store logs.
+**Redis :**  
+_redis_socket_path_: The redis server on which to store logs.  
 
 ```json
 {
@@ -39,13 +39,13 @@ redis_socket_path: The redis server on which to store logs.
 }
 ```
 
-Input Format :  
-input_format: An array of json objects, this array must contain all values needed by the output filters.  
+**Input Format :**  
+_input_format_: An array of json objects, this array must contain all values needed by the output filters.  
 Each object contains:
-* name: the name of the value
-* type: the type of the value (string or int only for now)
+* _name_: the name of the value
+* _type_: the type of the value (string or int only for now)
 
-For example, an input_format for a sofa connection would be: (see sofa filter doc -> body)
+For example, an input_format for a <ins>sofa connection</ins> would be: (see sofa filter doc -> body)
 
 ```json
 {
@@ -59,10 +59,10 @@ For example, an input_format for a sofa connection would be: (see sofa filter do
 }
 ```
 
-All connections require the same data than the filter to run, except for anomaly.  
-For anomaly connection you need to provide the same data as for tanomaly.
+For each connection between Buffer Filter and another Filter, you need to provide to Buffer the same data than you would have provide to the according Filter. Except for Anomaly Filter.
+For Anomaly connection you need to provide the same data as for **Tanomaly**.
 
-For example, an input_format for an anomaly connection would be: (see tanomaly filter doc -> body)
+For example, an input_format for an <ins>anomaly connection</ins> would be: (see tanomaly filter doc -> body)
 
 ```json
 {
