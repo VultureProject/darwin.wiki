@@ -45,7 +45,7 @@ Each object contains:
 * _name_: the name of the value
 * _type_: the type of the value (string or int only for now)
 
-For example, an input_format for a <ins>sofa connection</ins> would be: (see sofa filter doc -> body)
+For example, an input_format for a <ins>sofa connection</ins> would be: (see [Sofa documentation](https://github.com/VultureProject/darwin/wiki/Filter-Sofa#body))
 
 ```json
 {
@@ -126,10 +126,10 @@ Each object contains:
 }
 ```
 In the above example, a log line from:
-* <ins>source_1</ins> will be stored in <ins>anomaly_list_1</ins> **AND** <ins>sofa_list_1</ins>
-* <ins>source_2</ins> will be stored in <ins>anomaly_list_2</ins>
-* <ins>source_3</ins> will be stored in <ins>sofa_list_3</ins>  
-Additionally, all log lines will end up in <ins>sofa_list_all</ins>.  
+* _source_1_ will be stored in _anomaly_list_1_ **AND** _sofa_list_1_
+* _source_2_ will be stored in _anomaly_list_2_
+* _source_3_ will be stored in _sofa_list_3_  
+Additionally, all log lines will end up in _sofa_list_all_.  
 
 Any filter linked to a buffer will get from a log line only the data that it needs to perform, not paying attention to other data in log line. The only error handling is made on the **type** of the data, the <ins>content inspection is left to the output filter</ins>.
 
