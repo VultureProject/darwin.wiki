@@ -37,10 +37,12 @@ Example of darwin configuration for this filter :
 }
 ```
 ### Config file
-*  redis_socket_path _(optional)_ : the redis in which the filter will stock the data
-*  alert_redis_list_name _(optional)_ : the key under which the filter will stock the raised alerts in the redis
-*  alert_redis_channel_name _(optional)_ : the redis channel in which the raised alerts will be publish
-*  log_file_path _(optional)_ : the path in which the filter will write it's results
+*  **redis_socket_path** _(optional)_ : the Redis in which the filter will store the data
+*  **alert_redis_list_name** _(optional)_ : the key under which the filter will store the raised alerts in Redis
+*  **alert_redis_channel_name** _(optional)_ : the Redis channel in which the raised alerts will be publish
+*  **log_file_path** _(optional)_ : the path in which the filter will write it's results
+*  **start_detection_thread** _(optional)_ : force the start of the detection thread. By default, the thread is started if the local Redis given in config is a master thread. This can be useful when using Darwin on several nodes in a cluster, with a master Redis.
+*  **detection_frequency** _(optional)_ [default 300] : set the delay between two detection triggers by the detection thread, default is 300s (5min)
 
 Example :
 ```json
@@ -64,21 +66,11 @@ Example (legacy) :
 ## Body
 ```json
 [ 
-      ["<net_src_ip>","<net_dst_ip>","<net_dst_port>","<ip_proto>"], 
+      ["<net_src>","<net_dst>","<net_dst_port>","<ip_proto>"], 
       [...] 
 ]
 ```
-*or*
-```json
-{
-    "data": [ 
-                ["<net_src_ip>","<net_dst_ip>","<net_dst_port>","<ip_proto>"], 
-                [...] 
-            ]
-}
-```
-* Where *ip_proto* need to represent either udp (17), tcp (6), icmp(1). If it's icmp, no need for the field *net_dst_port*.
-* *mode* can be either **on**, if you want to start the thread, or **off**, if you want to stop it.
+* Where *ip_proto* need to represent either udp (17), tcp (6), icmp(1). If it's icmp, *net_dst_port* needs a value, but it won't be taken into account.
 
 ### Example 
 If you just want to send some data to the filter :
@@ -107,8 +99,8 @@ If you just want to send some data to the filter :
 ```
 
 ## Results
-Send no certitude back.
-Instead when the thread find an anomaly, write logs.
+Always sends a 0 certitude when the line is correct, 101 if not.
+A thread will asynchronously fetch all the data aggregated and execute the detection, so alerts will be generated periodically (if present).
 Example of log:
 ```json
 { 
