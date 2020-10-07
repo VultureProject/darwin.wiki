@@ -51,3 +51,41 @@ Those stats are given by the manager, and are:
 With Darwin v1.2, the manager gains statistics on requests, but also regular reporting to Redis pubsub/lists and regular files.
 
 To activate this capability, the reporting should be configured in the main configuration file (the configuration file should be v2, see [[Darwin-configuration]] for details). It can be done before launching Darwin, but one can also modify the configuration while Darwin is running, and send an *update_filters* command to apply the changes (see [[Management-socket]]. If no filters need to be updated, simply apply the command without specifying the filters' list to update).
+
+## Reporting format
+
+The format of statistics returned by the manager are as follows:
+
+```json
+{
+	"hostlookup": {
+		"status": "running",
+		"connections": 0,
+		"received": 0,
+		"entryErrors": 0,
+		"matches": 0,
+		"failures": 0,
+		"proc_stats": {
+			"cpu_percent": 0.0,
+			"memory_percent": 0.22171612167936347
+		}
+	},
+	"tanomaly": {
+		"status": "running",
+		"connections": 0,
+		"received": 0,
+		"entryErrors": 0,
+		"matches": 0,
+		"failures": 0,
+		"proc_stats": {
+			"cpu_percent": 0.0,
+			"memory_percent": 0.6964609050296497
+		}
+	}
+}
+```
+
+When the automatic reporting is activated, an additional key `timestamp` will be added, containing the timestamp as a valid RFC3339 UTC timestamp:
+```json
+"timestamp": "1970-01-01T00:00:00.000Z"
+```
