@@ -84,8 +84,8 @@ Each object contains:
 * _interval_: the interval (in seconds) between two sending tries (sent only if there is more logs than required_log_lines)
 * _required_log_lines_: the number of required logs before sending to output filter
 * _redis_lists_: an array of json objects containing a source and a list name (see Body section of this doc)
-    * _source_: a source name which will always be the first element of a log line (empty source in config will match all sources in body)
-    * _name_: the name of the redis storage associated to the source. 
+  * _source_: a source name which will always be the first element of a log line (empty source in config will match all sources in body)
+  * _name_: the name of the redis storage associated to the source. 
 
 ```json
 {
