@@ -28,10 +28,7 @@ If some errors occurs, you can find the logs in `test_error.log`.
 You can configure the testing paths in `tests/conf.py`
 
 Options:
-* **MANAGEMENT_SOCKET_PATH** _(string)_: Path to the manager's UNIX socket
-* **FILTER_SOCKETS_DIR** _(string)_: Directory containing darwin's UNIX sockets
-* **FILTER_PIDS_DIR** _(string)_: Directory containing darwin's PID files
-* **DEFAULT_CONFIGURATION_PATH** _(string)_: Path to the temporary darwin configuration _(should be removed automatically after the test end)_
+* **TEST_FILES_DIR** _(string)_: Root path for all files created during tests. This includes configuration files, sockets, pid files and some logging files (darwin_manager.log but not darwin.log)
 * **DEFAULT_MANAGER_PATH** _(string)_: Path to the manager.py
 * **DEFAULT_FILTER_PATH** _(string)_: Path to the darwin filter directory
 * **DEFAULT_PYTHON_EXEC** _(string)_: Path to the python executable used to launch the manager
@@ -39,10 +36,7 @@ Options:
 
 Example:
 ```python
-MANAGEMENT_SOCKET_PATH = '/var/sockets/darwin/darwin.sock'
-FILTER_SOCKETS_DIR = "/var/sockets/darwin/"
-FILTER_PIDS_DIR = "/var/run/darwin/"
-DEFAULT_CONFIGURATION_PATH = '/tmp/darwin.conf'
+TEST_FILES_DIR = '/tmp'
 DEFAULT_MANAGER_PATH = '/home/darwin/manager/manager.py'
 DEFAULT_FILTER_PATH = '/home/darwin/filters/'
 DEFAULT_PYTHON_EXEC = 'python3'
