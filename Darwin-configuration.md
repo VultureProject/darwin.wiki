@@ -32,6 +32,12 @@ _mandatory parameters are prepended with a "*", field type and defaults (if pres
     * `ERROR`
   * **cache_size** [number, 0]: Integer specifying the in-memory number of cache entries, but this might not be used by the filter (check filters' documentation for details)
   * **threshold** [number, 100]: Integer specifying the minimum certitude at which the filter will output an alert, 100 being the (inclusive) maximum.
+  * **network** [object]: Specifies the connection to the filter, default to using a UNIX Socket
+    * **socket_type** [string, "UNIX"]: type of socket to use :
+      * `UNIX` (default)
+      * `TCP`
+      * `UDP`
+    * **address_path** [string]: TCP/UDP : mandatory, IP address to use ; UNIX, optional : the socket path to use
 * report_stats [object]: ways to report at regular intervals statistics about the filters
   * **redis** [object]: report stats on Redis:
     * **unix_path** [string]: the fullpath to the Redis unix socket
@@ -56,10 +62,18 @@ This is an example v2 configuration:
       "exec_path": "/home/darwin/filters/darwin_session",
       "config_file": "/home/darwin/conf/fsession/fsession.conf",
       "next_filter": "logs_1",
+      "next_filter_network":{
+        "socket_type":"TCP",
+        "address_path":"[::1]:8282"
+      },
       "output": "LOG",
       "cache_size": 0,
       "nb_thread": 5,
-      "log_level": "DEBUG"
+      "log_level": "DEBUG",
+      "network":{
+        "socket_type": "TCP",
+        "address_path": "10.0.255.1:443"
+      }
     },
     {
       "name": "user_agent_1",
@@ -80,7 +94,11 @@ This is an example v2 configuration:
       "cache_size": 0,
       "nb_thread": 5,
       "log_level": "DEBUG",
-      "threshold": 95
+      "threshold": 95,
+      "network":{
+        "socket_type":"UDP",
+        "address_path":"4.3.4.3:8181"
+      }
     },
     {
       "name": "anomaly_1",
@@ -97,10 +115,17 @@ This is an example v2 configuration:
       "exec_path": "/home/darwin/filters/darwin_logs",
       "config_file": "/home/darwin/conf/flogs/flogs.conf",
       "next_filter": "end_1",
+      "next_filter_network":{
+        "socket_type":"UNIX"
+      },
       "output": "NONE",
       "cache_size": 0,
       "nb_thread": 5,
-      "log_level": "DEBUG"
+      "log_level": "DEBUG",
+      "network":{
+        "socket_type":"TCP",
+        "address_path":"[::1]:8282"
+      }
     },
     {
       "name": "end_1",

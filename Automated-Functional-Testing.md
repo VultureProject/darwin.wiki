@@ -33,6 +33,8 @@ Options:
 * **DEFAULT_FILTER_PATH** _(string)_: Path to the darwin filter directory
 * **DEFAULT_PYTHON_EXEC** _(string)_: Path to the python executable used to launch the manager
 * **VALGRIND_MEMCHECK** _(bool)_: Enable or disable valgrind tests on filters _(Note: disable on BSD systems)_
+* **DEFAULT_PROTOCOL** _(string)_: Sets the default protocol to use for spawning and communicating with the filters ('tcp', 'udp' or 'unix', note that most tests won't work with udp)
+* **DEFAULT_ADDRESS** _(string)_: default address to use if the default protocol is udp or tcp
 
 Example:
 ```python
@@ -40,7 +42,15 @@ TEST_FILES_DIR = '/tmp'
 DEFAULT_MANAGER_PATH = '/home/darwin/manager/manager.py'
 DEFAULT_FILTER_PATH = '/home/darwin/filters/'
 DEFAULT_PYTHON_EXEC = 'python3'
+DEFAULT_PROTOCOL = 'tcp'
+DEFAULT_ADDRESS = '127.0.0.1:12121'
 VALGRIND_MEMCHECK = False
+```
+
+Note: Network can also be set by passing arguments to the test.py script :
+
+```bash
+python test.py [--tcp | --udp | --unix] [ip_address]
 ```
 
 ## Developing test
