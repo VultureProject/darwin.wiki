@@ -21,6 +21,8 @@
   * [[TAnomaly|filter anomaly thread]]
   * [[Test|Test]]
   * [[Yara|filter yara]]
+  * [[PCR|filter pcr]]
+  * [[N-Sigma|filter nsigma]]
   * [[(Coming) Session|filter Session]]
   * [[(Obsolete) End|filter End]]
   * [[(Obsolete) Logs|filter Logs]]
